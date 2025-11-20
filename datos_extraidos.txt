@@ -1,0 +1,33 @@
+======================================================================
+DATOS EXTRAÍDOS DE ARCHIVOS FASTA
+Fecha de extracción: 2025-11-19 18:43:24
+======================================================================
+
+
+======================================================================
+SECUENCIA 1
+======================================================================
+Archivo:    especie1.fa
+ID:         AEMK02000452.1
+Especie:    Sus scrofa (Cerdo)
+Longitud:   66,633,712 nucleótidos
+Encabezado: >AEMK02000452.1 dna:primary_assembly primary_assembly:Sscrofa11.1:AEMK02000452.1:1:3843259:1 REF
+
+Primeros 200 nucleótidos:
+CACTGTCTTTGATGAACGGAGGCAAATAGAACCGTGAGTAATGATCAGTTATTATTGACTGCCACACTTTCAAATCCAGTTTGACAATCTGATTTATTAAGAAAAAGATATTAATCTATTTCAGTAAATCCTTGCATGATTGTATAAATGAATGGTGTAAGCTATGGATCCATGGATAGAATGTCTCAATTTTTTAATCA
+
+======================================================================
+
+======================================================================
+SECUENCIA 2
+======================================================================
+Archivo:    especie2.fa
+ID:         ALT_CTG8_1_12
+Especie:    Danio rerio (Pez cebra)
+Longitud:   305,732,085 nucleótidos
+Encabezado: >ALT_CTG8_1_12 dna:scaffold scaffold:GRCz11:ALT_CTG8_1_12:1:976511:1
+
+Primeros 200 nucleótidos:
+ACATCCTGTGTTTAAGTTCTCACTCAAAGCTTGCCCCCTAAAATGTATCTAAACTATGCCACTGTGCTTCTTTAAAGGTTCACGAAACCCTCAAGTACTTTTTTTGAGATTTTAACAGATTTGTGAGAGTTAAGCATCAGTTAAGACAATGTTAGCACCTGTTAGCTTTAATTGTGGGGAAAACTGGGTAATTTTGAGCT
+
+======================================================================
